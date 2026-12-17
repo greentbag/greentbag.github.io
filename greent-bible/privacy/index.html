@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="녹차성경의 기기 내 기록, 선택적 백업과 복구, 공유, 기록 삭제 및 개인정보 문의 방법을 안내합니다.">
+  <title>녹차성경 개인정보처리방침 | 녹차티백</title>
+  <style>
+    :root { --paper:#fffdf7; --ink:#252d28; --muted:#505d54; --leaf:#285540; --gold:#86651d; --line:#d4dcd2; --tint:#e8f1e8; }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#131a16; --ink:#ecf2eb; --muted:#bccabe; --leaf:#abd6b8; --gold:#e2c46f; --line:#3b4b3f; --tint:#20392a; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:1.0625rem/1.85 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; word-break:keep-all; overflow-wrap:anywhere; }
+    main { max-width:46rem; margin:auto; padding:clamp(2rem,7vw,5rem) clamp(1.25rem,4vw,2rem); }
+    header { border-top:3px solid var(--leaf); padding-top:1.3rem; }
+    h1,h2 { line-height:1.4; letter-spacing:-.035em; color:var(--leaf); }
+    h1 { margin:.55rem 0; font-size:clamp(1.65rem,5vw,2.4rem); }
+    h2 { margin:0 0 .85rem; font-size:1.25rem; }
+    p { margin:.65rem 0; }
+    header p,footer { font-size:.94rem; color:var(--muted); }
+    header strong { color:var(--gold); }
+    .summary { margin:1.7rem 0 .6rem; padding:1.1rem 1.3rem; border-radius:.65rem; background:var(--tint); }
+    section { padding:1.75rem 0 1.2rem; border-bottom:1px solid var(--line); }
+    ul { padding-left:1.25rem; margin:.7rem 0; }
+    li + li { margin-top:.65rem; }
+    li::marker { color:var(--gold); }
+    a { color:var(--leaf); text-underline-offset:.19em; }
+    a:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+    footer { padding-top:1rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <strong>녹차티백</strong>
+    <h1>녹차성경 개인정보처리방침</h1>
+    <p>시행일 <time datetime="2026-12-17">2026년 12월 17일</time> · Android 앱 com.greentbag.bible</p>
+  </header>
+  <p class="summary">녹차성경은 회원가입 없이 이용할 수 있습니다. 성경을 읽고 검색하거나 기록을 작성할 때 녹차티백 서버로 내용을 보내지 않습니다. 사용자가 백업을 연결하거나 공유를 선택하면 해당 파일이나 앱으로 내용이 전달됩니다.</p>
+  <section>
+    <h2>기기에서 처리하는 정보</h2>
+    <p>녹차성경은 성경, 찬송가, 교독문을 기기 안에서 검색합니다. 작성한 노트, 즐겨찾기 색상과 말씀 범위, 주보와 템플릿, 작성·수정 시각을 기기에 저장합니다. 선택한 판본과 화면 설정도 기기에 보관합니다.</p>
+    <p>오류를 확인하기 위해 앱 버전, 기기 모델, Android 버전, 화면 전환, 터치 처리 여부, 오류 종류와 실행 위치를 앱 전용 공간에 기록합니다. 이 진단 기록에는 노트 내용, 성경 본문, 검색어, 입력한 글자, 클립보드 내용, 백업 파일 주소가 들어가지 않습니다. 진단 기록은 외부로 자동 전송하지 않으며, 오래된 기록부터 교체해 총 1MB 미만으로 유지합니다.</p>
+    <p>앱에는 직접 인터넷 통신을 위한 권한이나 광고·분석 SDK가 없습니다. 녹차티백은 앱의 사용자 기록을 판매하거나 광고에 이용하지 않습니다.</p>
+  </section>
+  <section>
+    <h2>선택한 파일로 자동 백업과 복구</h2>
+    <p>처음 설치하면 자동 백업은 꺼져 있습니다. <strong>환경설정 → 기록 관리</strong>에서 새 파일을 연결하거나 기존 파일을 선택해 복구하면 앱이 그 파일을 읽고 쓸 권한을 유지합니다. 연결한 뒤에는 기록을 변경할 때와 예약된 작업이 실행될 때 파일을 갱신합니다. 기기를 다시 시작한 뒤에도 백업을 이어 가기 위해 재부팅 알림을 받는 권한을 사용합니다.</p>
+    <p>백업에는 노트와 말씀 범위, 즐겨찾기, 주보와 템플릿, 항목 간 연결 정보, 작성·수정 시각, 기록 식별자와 삭제 이력이 들어갑니다. 복구할 때는 파일을 읽어 기기 기록과 합칩니다. 표시 설정과 진단 기록은 백업 대상에서 제외됩니다.</p>
+    <p>기기 저장소를 선택하면 파일은 기기에 저장됩니다. Google Drive 등 클라우드 저장소를 선택하면 해당 서비스가 파일을 기기 밖으로 전송하고 보관할 수 있습니다. 이때 전송 보안, 접근 권한과 보관 기간에는 해당 서비스의 정책이 적용됩니다. 녹차티백은 이 파일을 별도 서버에 보관하지 않습니다.</p>
+    <p><strong>백업 파일은 앱에서 암호화하지 않은 JSON 파일입니다.</strong> 파일에 접근할 수 있는 사람은 노트 내용도 읽을 수 있습니다. 본인만 접근할 수 있는 위치를 선택하고 공유 설정을 확인하세요.</p>
+  </section>
+  <section>
+    <h2>복사와 공유</h2>
+    <p>복사하면 선택한 내용이 기기의 클립보드에 저장됩니다. 공유하면 선택한 내용이 Android 공유 화면을 거쳐 사용자가 지정한 앱에 전달됩니다. 이후 해당 앱의 개인정보처리방침에 따라 내용이 처리됩니다.</p>
+  </section>
+  <section id="delete">
+    <h2>보관 기간과 삭제 방법</h2>
+    <ul>
+      <li><strong>내 기록</strong>에서 노트와 즐겨찾기를, 주보와 템플릿 목록에서 해당 항목을 지울 수 있습니다. <strong>환경설정 → 기록 관리 → 모든 기록 삭제하기</strong>를 선택하고 확인하면 네 종류의 기록을 함께 삭제합니다.</li>
+      <li><strong>환경설정 → 기록 관리 → 연결 해제</strong>를 선택하면 자동 백업을 중단하고 선택한 문서의 접근 권한을 해제합니다. 연결을 끊어도 기기 기록과 외부 파일은 남습니다.</li>
+      <li>앱은 복구 과정에서 삭제한 기록이 되살아나지 않도록 삭제 이력을 유지합니다. 백업 파일 손상에 대비해 내부 사본도 최대 5개까지 보관합니다. 설정, 삭제 이력, 내부 사본과 진단 기록까지 지우려면 Android 설정에서 녹차성경의 앱 데이터를 삭제하거나 앱을 제거하세요.</li>
+      <li>기기나 클라우드에 별도로 저장한 백업은 앱을 제거해도 남을 수 있습니다. 해당 저장소에서 직접 삭제하고, 필요한 경우 휴지통과 이전 버전도 확인하세요. 이미 공유한 내용은 전달한 앱이나 서비스에서 관리해 주세요.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>문의와 방침 변경</h2>
+    <p>개인정보의 열람·정정·삭제나 처리 중지에 관한 문의는 녹차티백의 개인정보 문의처 <a href="mailto:audiosignal@gmail.com">audiosignal@gmail.com</a>으로 보내 주세요. 문의할 때 노트 원문이나 백업 파일을 첨부할 필요는 없습니다.</p>
+    <p>문의 메일의 발신 주소와 내용은 답변과 요청 처리에 사용합니다. 처리가 끝나면 지체 없이 삭제합니다. 법령에 따라 보관해야 하는 정보는 정해진 기간 동안만 보관합니다.</p>
+    <p>방침을 변경하면 이 페이지에 변경 내용과 시행일을 안내합니다.</p>
+  </section>
+  <footer>
+    <p>이 안내 페이지는 GitHub Pages에서 제공합니다. 페이지를 방문하면 GitHub가 보안을 위해 접속 IP 주소를 기록합니다. 자세한 내용은 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages 안내</a>에서 확인할 수 있습니다.</p>
+  </footer>
+</main>
+</body>
+</html>
